@@ -58,12 +58,14 @@ en 2026:
   consulta tu caso específico).
 - **Régimen Simple de Tributación (RST)**, la opción que usan muchos
   freelancers e independientes: tarifas progresivas entre **1.2% y
-  14.5%** según tu actividad y nivel de ingresos, con tope de ingresos
-  brutos anuales de 100.000 UVT en general, pero de **12.000 UVT
-  (~$628.488.000 COP en 2026)** para actividades donde predomina el
-  factor intelectual — la categoría donde suelen entrar los freelancers
-  profesionales y consultores remotos, muy por encima de lo que gana la
-  mayoría de quienes hacen esta consulta.
+  14.5%** según tu actividad y nivel de ingresos, con un tope de ingresos
+  brutos anuales de **100.000 UVT (~$5.237.400.000 COP en 2026)**. Antes
+  existía un tope más bajo de 12.000 UVT específico para servicios
+  profesionales, de consultoría y científicos (donde predomina el factor
+  intelectual), pero la Corte Constitucional lo declaró inconstitucional
+  en la Sentencia C-540 de 2023 (notificada en 2024): hoy el tope de
+  100.000 UVT aplica por igual a esas actividades, muy por encima de lo
+  que gana la mayoría de quienes hacen esta consulta.
 
 Estas son las reglas generales, pero tu clasificación exacta (qué régimen
 te conviene, qué puedes descontar) depende de tu caso específico —
