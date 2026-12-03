@@ -44,7 +44,7 @@ concretas. El puntaje de corte varía según el tipo de sorteo:
 |---|---|
 | General / Canadian Experience Class (CEC), sin nominación | **Low-mid 500s** (518-523 aprox. — llegó a 523 el 18 de agosto de 2026, el corte más alto del año para esta categoría; los sorteos CEC más recientes se han estabilizado cerca de 518-519 — 518 el 29 de septiembre de 2026 y 519 el 15 de octubre de 2026, el más reciente a la fecha) |
 | Sorteos en francés | Se ha movido entre **382 y 435** durante 2026 — bajó hasta 382 el 19 de agosto de 2026 (el corte más bajo del año) y subió a 435 el 16 de octubre de 2026 (el corte más alto del año); tras la pausa de inicios de noviembre, el primer sorteo de francés reanudado fue el 25 de noviembre de 2026, con 6.000 invitaciones a un corte de 401, el sorteo más reciente a la fecha; sigue siendo más accesible que el sorteo general si tienes nivel de francés, aunque la brecha se ha reducido |
-| Categorías específicas (salud, oficios, etc.) | Varía, generalmente más bajo que el sorteo general |
+| Categorías específicas (salud, oficios, etc.) | Varía, generalmente más bajo que el sorteo general — aunque el primer sorteo de categoría STEM desde 2024 (26 de noviembre de 2026) rompió ese patrón: solo 600 invitaciones a un corte de **547**, el más alto de cualquier sorteo tras la reanudación, por encima incluso del sorteo general |
 | Con nominación provincial (PNP) | **673-772 aprox.** — la nominación suma 600 puntos por sí sola (subió a 772 el 13 de octubre de 2026, el corte más alto del año, y bajó a 761 el 26 de octubre; tras la pausa de sorteos de principios de noviembre, el primer sorteo PNP tras la reanudación —23 de noviembre de 2026, el más grande del año con 1.999 invitaciones— bajó al corte más bajo de 2026: 673) |
 
 > **Sorteos reanudados el 23 de noviembre de 2026 tras la pausa por el
@@ -58,7 +58,10 @@ concretas. El puntaje de corte varía según el tipo de sorteo:
 > del año para esta categoría (673) y el mayor número de invitaciones PNP
 > de 2026 (1.999) — probablemente reflejo del recálculo general de
 > puntajes. Dos días después, el 25 de noviembre de 2026, IRCC hizo un
-> sorteo de **francés** con 6.000 invitaciones a un corte de 401. A la
+> sorteo de **francés** con 6.000 invitaciones a un corte de 401. Al día
+> siguiente, el 26 de noviembre de 2026, IRCC hizo el primer sorteo de
+> **categoría STEM** desde 2024, con apenas 600 invitaciones a un corte
+> de 547 — el más alto de cualquier sorteo desde la reanudación. A la
 > fecha de esta actualización, IRCC todavía no ha hecho un nuevo sorteo
 > general/CEC bajo las reglas revisadas, así que el corte de esa
 > categoría en la tabla sigue siendo el último real antes de la pausa,
